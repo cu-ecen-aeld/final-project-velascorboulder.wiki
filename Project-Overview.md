@@ -19,15 +19,14 @@ Yocto 5.0 (scarthgap)
 * alsa
 ### Previously Discussed Content
 ***
-TBD
+I plan to use content from the Yocto course. Specifically the build and runqemu scripts.
 ### New Content
-
 ***
-TBD
+I plan on using gstreamer to combine the audio and video to streams.
+I plan on using alsa to collect all the audio streams and mix them together.
 ### Shared Material
-
 ***
-TBD
+No shared material
 ### Source Code Organization
 
 ***
