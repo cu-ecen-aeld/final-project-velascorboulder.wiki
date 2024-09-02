@@ -3,7 +3,7 @@
 ***
 For my final project I will be making a very rudimentary beamforming microphone array. The user will be able to steer the beam using the keyboard. There will be a camera attached the to the system to get a visual representation of what the microphone array is picking up.
 
-tbd
+The motivation for this came to me when my wife sent me a video she captured on her phone of a bird singing a beautiful song. When I played back the video I heard a lot of ambient noise from the surrounding area and very little of the singing bird. With this device you will be able to capture the nature sounds you really want to listen to.
 ### Target Build System
 
 ***
