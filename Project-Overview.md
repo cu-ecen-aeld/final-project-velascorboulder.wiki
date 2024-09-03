@@ -17,11 +17,12 @@ Yocto 5.0 (scarthgap)
 * [TP Link USB Hub](https://www.amazon.com/TP-LINK-UH720-7-Port-Smart-Charging/dp/B00SCX6I8A/ref=sr_1_1?crid=12BBIIJAHOZHE&dib=eyJ2IjoiMSJ9.TfT58x2C_EV7jb1ModsqwCLCYxZokr69a-DhQqNhQwNA9KoloaiprZin0uLggtAirB4eDhFXYLQTq-kqw-NFgPyuE5f7iVajJ8SFL5EMXWylzVRzi76tHrvjqRIk7Oi8UrM1kxxThj7i4ARgKC-62VkGp0RpcxaV6lNjPhvVkhQKOq3CRkNnFpBU_LJDHf2SYO1sGAvwT1qQw7s44BGD6tHTGsCk4T7aOdF82yne-l4._iBDo-ZiZS2-vAGjHC2ipu2dixj6WjjbuKchVv3epE0&dib_tag=se&keywords=tp%2Blink%2Bpowered%2Busb%2Bseven%2Bport%2Bhub&qid=1725254746&sprefix=tp%2Blink%2Bpowered%2Busb%2Bseven%2Bport%2Bhub%2Caps%2C140&sr=8-1&th=1)
 ### Open Source Projects Used
 ***
-* gstreamer
-* alsa
+* [gstreamer](https://gstreamer.freedesktop.org/)
+* [alsa](https://www.alsa-project.org/wiki/Main_Page)
 ### Previously Discussed Content
 ***
 I plan to use content from the Yocto course. Specifically the build and runqemu scripts.
+I will also be using knowledge from the content that describes how to make daemons and startup scripts so that this application can startup and run automatically on boot up.
 ### New Content
 ***
 I plan on using gstreamer to combine the audio and video to streams.
@@ -30,7 +31,8 @@ I plan on using alsa to collect all the audio streams and mix them together.
 ***
 No shared material
 ### Source Code Organization
-
+* All code will be hosted on final project repository
+* 
 ***
 TBD
 ### Group Overview
