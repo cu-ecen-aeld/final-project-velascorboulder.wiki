@@ -32,18 +32,14 @@ I plan on using alsa to collect all the audio streams and mix them together.
 No shared material
 ### Source Code Organization
 * All code will be hosted on final project repository
-* 
+* [https://github.com/cu-ecen-aeld/final-project-velascorboulder](https://github.com/cu-ecen-aeld/final-project-velascorboulder)
 ***
 TBD
 ### Group Overview
-
 ***
-TBD
+* Working Independently
 ### Team Project Members
-
 ***
 Me
 ### Schedule Page
-
 ***
-TBD
