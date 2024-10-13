@@ -13,8 +13,7 @@ https://thesofproject.github.io/latest/algos/tdfb/time_domain_fixed_beamformer.h
 * Show application startup 
 * Show controls, gain+, gain-, DoA
 
-https://drive.google.com/file/d/1-3quAz0icKh9B8o1tC3bvCVFq_MojAAc/view?usp=drivesdk
-
+[Demo Video](https://drive.google.com/file/d/1-3quAz0icKh9B8o1tC3bvCVFq_MojAAc/view?usp=drive_link)
 ### Challenges
 ***
 * Getting order of microphones correct. In order for algorithm to work, you have to delay the microphone signal of specific microphones a certain amount of samples. For example, if I want to delay microphone #3 by 3 samples, the application has to know which mic is #3 and so on. I had to use libusb to gather information about the devices and correlate usb port number with index in the microphone array.
